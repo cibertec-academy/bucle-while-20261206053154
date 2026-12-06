@@ -1,0 +1,38 @@
+# BucleWhile
+
+Ejercicios del **while** (y do-while) de la **Semana 6 · Sesión 12** del curso *Introducción a la Algoritmia* (Cibertec).
+Las ventanas ya están armadas: tú solo programas el botón.
+
+## Cómo abrirlo
+
+1. En **Git Bash**, dentro de tu carpeta `eclipse-workspace`:
+
+   ```bash
+   git clone https://github.com/cibertec-academy/bucle-while-20261206053154.git
+   ```
+
+2. En **Eclipse**: **File › Import… › General › Existing Projects into Workspace › Browse**, elige la carpeta `bucle-while-20261206053154` › **Finish**.
+3. Abre un ejercicio en `src/www/cibertec` y ejecútalo: **Run As › Java Application**.
+
+## Ejercicios
+
+| Archivo | Qué hay que hacer |
+|---|---|
+| `Ejercicio01.java` | La laptop de Cuybit: ¿cuántas semanas hay que ahorrar? (while) |
+| `Ejercicio02.java` | Reto: ¿cuántos cuadernos alcanzan con el presupuesto? (while) |
+
+Cada archivo trae el enunciado arriba y el botón con la plantilla:
+
+```java
+// Declaración de variables
+
+// Entrada de datos
+
+// Proceso de cálculo
+
+// Salida de resultados
+```
+
+El botón **Borrar** ya está hecho. En el Ejercicio 02 también viene hecho el método `obtenerPrecio`.
+
+Este repositorio es **de solo lectura**: clónalo y trabaja en tu PC.
