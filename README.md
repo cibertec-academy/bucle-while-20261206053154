@@ -1,6 +1,6 @@
 # BucleWhile
 
-Ejercicios del **while** de la **Semana 6 · Sesión 12** del curso *Introducción a la Algoritmia* (Cibertec).
+Ejercicios del **while** y del **do-while** de la **Semana 6 · Sesión 12** del curso *Introducción a la Algoritmia* (Cibertec).
 Las ventanas ya están armadas: tú solo programas el botón.
 
 ## Cómo abrirlo
@@ -20,6 +20,8 @@ Las ventanas ya están armadas: tú solo programas el botón.
 |---|---|
 | `Ejercicio01.java` | La alcancía de Cuybit: ¿cuántos días y cuánto junta? (while) |
 | `Ejercicio02.java` | Reto: ¿cuántos cuadernos alcanzan con el dinero? (while) |
+| `Ejercicio03.java` | Los saltos de Cuybit: cuenta saltos y metros. (do-while) |
+| `Ejercicio04.java` | Reto: las vueltas de Martha. (do-while) |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 
