@@ -12,12 +12,14 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 02 · Reto alumno · Caso Rosita: ¿cuántos cuadernos alcanzan?
-// Cada cuaderno cuesta S/ 5. Ingresa cuánto dinero tiene el papá. Con un while:
-//   - Mientras alcance otro cuaderno, imprímelo y súmalo.
-//   - Al final: cantidad total (contador).
-//   - Al final: precio total (acumulador).
-// ¡Hazlo como la alcancía de Cuybit! La ventana ya está armada: solo programa el botón Procesar.
+// Ejercicio 02 · Reto alumno · Caso Rosita: ¿cuántos días?
+// Doña Rosa mete S/ 5 cada día en su caja. Ingresa cuánto quiere juntar:
+//   - Muestra cada día y lo que lleva juntado.
+//   - Al final: ¿cuántos días fueron? (contador)
+//   - ¿Cuánto dinero juntó? (acumulador)
+// No sabemos cuántos días: repite con un while MIENTRAS no llegue a lo que quiere.
+// Prueba: dinero 32 -> Días : 7 / Total juntado : 35
+// La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;

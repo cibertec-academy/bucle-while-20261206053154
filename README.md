@@ -19,7 +19,7 @@ Las ventanas ya están armadas: tú solo programas el botón.
 | Archivo | Qué hay que hacer |
 |---|---|
 | `Ejercicio01.java` | La alcancía de Cuybit: ¿cuántos días y cuánto junta? (while) |
-| `Ejercicio02.java` | Reto: ¿cuántos cuadernos alcanzan con el dinero? (while) |
+| `Ejercicio02.java` | Reto: ¿cuántos días tarda Doña Rosa en juntar su dinero? (while) |
 | `Ejercicio03.java` | Los saltos de Cuybit: cuenta saltos y metros. (do-while) |
 | `Ejercicio04.java` | Reto: las vueltas de Martha. (do-while) |
 

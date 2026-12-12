@@ -13,11 +13,13 @@ import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
 // Ejercicio 04 · Reto alumno · do-while · Las vueltas de Martha
-// Cada vuelta al parque mide 400 metros. Ingresa cuántos metros quiere caminar Martha:
-//   - Siempre da al menos una vuelta. Imprime cada una.
-//   - Al final: cantidad de vueltas (contador).
-//   - Al final: total de metros (acumulador).
-// ¡Hazlo como los saltos de Cuybit! La ventana ya está armada: solo programa el botón Procesar.
+// Martha sale a caminar y cada vuelta avanza 400 metros. Ingresa cuántos metros quiere caminar:
+//   - Imprime cada vuelta.
+//   - Al final: ¿cuántas vueltas dio? (contador)
+//   - ¿Cuántos metros avanzó? (acumulador)
+// Martha camina al menos una vuelta, aunque ingreses 0: usa do-while.
+// Prueba: metros 1000 -> Vueltas : 3 / Metros : 1200
+// La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio04 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;
