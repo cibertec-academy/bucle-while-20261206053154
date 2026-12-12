@@ -1,6 +1,6 @@
 # BucleWhile
 
-Ejercicios del **while** (y do-while) de la **Semana 6 · Sesión 12** del curso *Introducción a la Algoritmia* (Cibertec).
+Ejercicios del **while** de la **Semana 6 · Sesión 12** del curso *Introducción a la Algoritmia* (Cibertec).
 Las ventanas ya están armadas: tú solo programas el botón.
 
 ## Cómo abrirlo
@@ -18,8 +18,8 @@ Las ventanas ya están armadas: tú solo programas el botón.
 
 | Archivo | Qué hay que hacer |
 |---|---|
-| `Ejercicio01.java` | La laptop de Cuybit: ¿cuántas semanas hay que ahorrar? (while) |
-| `Ejercicio02.java` | Reto: ¿cuántos cuadernos alcanzan con el presupuesto? (while) |
+| `Ejercicio01.java` | La alcancía de Cuybit: ¿cuántos días y cuánto junta? (while) |
+| `Ejercicio02.java` | Reto: ¿cuántos cuadernos alcanzan con el dinero? (while) |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 
@@ -33,6 +33,6 @@ Cada archivo trae el enunciado arriba y el botón con la plantilla:
 // Salida de resultados
 ```
 
-El botón **Borrar** ya está hecho. En el Ejercicio 02 también viene hecho el método `obtenerPrecio`.
+El botón **Borrar** ya está hecho.
 
 Este repositorio es **de solo lectura**: clónalo y trabaja en tu PC.
