@@ -12,20 +12,19 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 03 · do-while · Los saltos de Cuybit
-// Cuybit sale a saltar y cada salto avanza 2 metros. Ingresa cuántos saltos quiere dar:
-//   - Imprime cada salto.
-//   - Al final: ¿cuántos saltos dio? (contador)
-//   - ¿Cuántos metros avanzó? (acumulador)
-// Cuybit salta al menos una vez, aunque ingreses 0: usa do-while.
-// Prueba: saltos 3 -> Saltos : 3 / Metros : 6
+// Ejercicio 03 · do-while · La familia de Cuybit
+// Hay 2 cuyes y cada mes la familia se duplica. Ingresa cuántos cuyes quieres tener (casilla Meta):
+//   - Muestra cada mes y cuántos cuyes hay.
+//   - Al final: ¿cuántos meses pasaron? (contador)
+//   - ¿Cuántos cuyes hay al final? (acumulador)
+// Prueba: meta 30 -> Meses : 4 / Cuyes al final : 32
 // La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio03 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
-	private JLabel lblSaltos;
-	private JTextField txtSaltos;
+	private JLabel lblMeta;
+	private JTextField txtMeta;
 	private JButton btnProcesar;
 	private JButton btnBorrar;
 	private JScrollPane scrollPane;
@@ -47,7 +46,7 @@ public class Ejercicio03 extends JFrame implements ActionListener {
 	 * Create the frame.
 	 */
 	public Ejercicio03() {
-		setTitle("Saltos");
+		setTitle("Cuyes");
 		setResizable(false);
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setBounds(100, 100, 420, 330);
@@ -56,14 +55,14 @@ public class Ejercicio03 extends JFrame implements ActionListener {
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
 
-		lblSaltos = new JLabel("Saltos");
-		lblSaltos.setBounds(10, 14, 80, 23);
-		contentPane.add(lblSaltos);
+		lblMeta = new JLabel("Meta");
+		lblMeta.setBounds(10, 14, 80, 23);
+		contentPane.add(lblMeta);
 
-		txtSaltos = new JTextField();
-		txtSaltos.setBounds(95, 14, 120, 23);
-		contentPane.add(txtSaltos);
-		txtSaltos.setColumns(10);
+		txtMeta = new JTextField();
+		txtMeta.setBounds(95, 14, 120, 23);
+		contentPane.add(txtMeta);
+		txtMeta.setColumns(10);
 
 		btnProcesar = new JButton("Procesar");
 		btnProcesar.addActionListener(this);
@@ -105,8 +104,8 @@ public class Ejercicio03 extends JFrame implements ActionListener {
 	}
 
 	protected void actionPerformedBtnBorrar(ActionEvent e) {
-		txtSaltos.setText("");
+		txtMeta.setText("");
 		textArea.setText("");
-		txtSaltos.requestFocus();
+		txtMeta.requestFocus();
 	}
 }

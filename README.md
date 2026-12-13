@@ -20,8 +20,8 @@ Las ventanas ya están armadas: tú solo programas el botón.
 |---|---|
 | `Ejercicio01.java` | La alcancía de Cuybit: ¿cuántos días y cuánto junta? (while) |
 | `Ejercicio02.java` | Reto: ¿cuántos días tarda Doña Rosa en juntar su dinero? (while) |
-| `Ejercicio03.java` | Los saltos de Cuybit: cuenta saltos y metros. (do-while) |
-| `Ejercicio04.java` | Reto: las vueltas de Martha. (do-while) |
+| `Ejercicio03.java` | La familia de Cuybit: ¿en cuántos meses hay los cuyes que quieres? (do-while) |
+| `Ejercicio04.java` | Reto: Martha entrena; cada día camina el doble. (do-while) |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 
